@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# 대용량 파일
+fintech_raw.xlsx
+핀테크_데이터_분석_0418.xlsx
+clients/*/data/braze/
+
+# 임시 출력
+_조인결과.csv
+*.tmp
+
+# macOS
+.DS_Store
+
+# Streamlit 로컬 전용 파일
+.streamlit/secrets.toml

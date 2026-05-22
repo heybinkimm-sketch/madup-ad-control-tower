@@ -1,0 +1,9 @@
+# 광고주 설정 파일 — 샘플_커머스
+name: 샘플 커머스
+key_metric: "구매CPA(원)"      # 신호등/이슈 판정 기준 지표
+alert_threshold: 1.3           # 7일평균 대비 130% 초과 시 🔴
+warn_threshold: 1.2            # 7일평균 대비 120% 초과 시 🟡
+channels:
+  - 구글
+  - 메타
+  - 네이버

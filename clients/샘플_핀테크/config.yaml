@@ -1,0 +1,9 @@
+# 광고주 설정 파일 — 샘플_핀테크
+name: 샘플 핀테크
+key_metric: "가입CPA(원)"      # 핀테크는 회원가입 CPA가 핵심
+alert_threshold: 1.3
+warn_threshold: 1.2
+channels:
+  - 구글
+  - 메타
+  - 네이버
